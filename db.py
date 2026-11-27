@@ -6,7 +6,7 @@ from sqlalchemy.orm import sessionmaker, declarative_base
 
 # MySQL server address. Format: mysql+pymysql://USERNAME:PASSWORD@HOST:PORT
 # XAMPP: username is root and the password is empty
-SERVER_URL = "mysql+pymysql://root:root@localhost:3306/training"
+SERVER_URL = "postgresql+psycopg2://navid_bmwp_user:D3SOvks3wfmzBVc8yhXisZgx6aiiDM4P@dpg-dc4mns7f3r2c73bvqdqg-a.oregon-postgres.render.com/navid_bmwp"
 # DB_NAME = "alchemyBD"
 
 # # Create the database automatically if it doesn't exist yet
